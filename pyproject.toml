@@ -1,0 +1,12 @@
+[project]
+name = "hr-doc-intel"
+version = "1.0.0"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.flake8]
+max-line-length = 99
+exclude = [".git", "__pycache__", "venv", ".venv"]
