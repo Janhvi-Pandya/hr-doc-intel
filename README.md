@@ -1,6 +1,6 @@
 # HR Document Intelligence Platform
 
-![CI](https://github.com/<OWNER>/<REPO>/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Janhvi-Pandya/hr-doc-intel/actions/workflows/ci.yml/badge.svg)
 
 An internal platform that lets HR teams upload policy documents and enables employees to search them using natural-language queries powered by semantic embeddings. Access is controlled through JWT-based role-based access control (RBAC).
 
@@ -122,7 +122,7 @@ Add this badge to your repo by replacing `<OWNER>/<REPO>` in the badge URL at th
 
 ```bash
 # Clone the repository
-git clone https://github.com/<OWNER>/<REPO>.git
+git clone https://github.com/Janhvi-Pandya/hr-doc-intel.git
 cd hr-doc-intel
 
 # Create a virtual environment
