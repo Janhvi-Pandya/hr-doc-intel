@@ -105,12 +105,6 @@ The GitHub Actions workflow (`.github/workflows/ci.yml`) runs on every push and 
 
 The workflow does **not** deploy — it validates code quality only.
 
-### Status Badge
-
-Add this badge to your repo by replacing `<OWNER>/<REPO>` in the badge URL at the top of this file with your GitHub username and repository name.
-
----
-
 ## Running Locally
 
 ### Prerequisites
@@ -153,8 +147,6 @@ On first startup, a seed admin account is created:
 |-------|-------|
 | Username | `admin` |
 | Password | `admin123` |
-
-**Change this immediately in production.**
 
 ### Run Tests
 
