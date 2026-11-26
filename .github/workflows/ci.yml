@@ -41,3 +41,28 @@ jobs:
       - name: Run tests
         run: |
           pytest tests/ -v --tb=short
+
+  docker-build:
+    needs: lint-and-test
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the Docker image
+        run: docker build -t hr-doc-intel:${{ github.sha }} .
+
+      - name: Smoke test the container
+        run: |
+          docker run -d --name app -p 8000:8000 hr-doc-intel:${{ github.sha }}
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:8000/health; then
+              echo
+              echo "Container is healthy after $i checks"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Container did not become healthy" >&2
+          docker logs app
+          exit 1
